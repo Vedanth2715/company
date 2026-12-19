@@ -1,0 +1,51 @@
+Employee_ID,Employee_Name,Email Address,Department,Role,Project_Name,Project_Progress_Rate,Project_Start_Date,Project_Deadline_Date,Attendance_Percentage,Monthly_Work_Hours,Completed_Tasks_Count,Pending_Tasks_Count,Manager_Rating,Peer_Rating,Overall_Performance_Score,Feedback
+EMP001,Aarav Sharma,aarav.sharma@company.com,Development,Software Engineer,FinTrack App,8,2025-01-10,2025-03-30,94,160,32,4,8.5,8.2,8.23,Need clarification on requirements for the next sprint.
+EMP002,Diya Nair,diya.nair@company.com,QA,QA Analyst,HealthPlus Portal,7,2025-01-05,2025-03-20,91,158,28,6,7.8,7.9,7.83,Need clarification on requirements for the next sprint.
+EMP003,Rohan Patel,rohan.patel@company.com,DevOps,DevOps Engineer,CloudSync Migration,9,2024-12-15,2025-02-28,96,170,35,3,9.1,8.7,8.93,Successfully deployed the beta version.
+EMP004,Meera Iyer,meera.iyer@company.com,Data Science,Data Scientist,SalesForecast AI,6,2025-01-12,2025-04-10,88,150,22,8,7.2,7.0,7.07,"Documentation is 50% complete, code is stable."
+EMP005,Krishna Rao,krishna.rao@company.com,Support,Support Engineer,TicketAssist System,8,2024-11-20,2025-02-10,97,165,40,2,8.8,8.5,8.6,"Documentation is 50% complete, code is stable."
+EMP006,Ananya Gupta,ananya.gupta@company.com,Development,Senior Developer,EduLearn Platform,7,2024-12-01,2025-03-15,92,162,30,5,8.0,8.1,8.03,Completed the initial phase ahead of schedule.
+EMP007,Harsh Verma,harsh.verma@company.com,QA,Senior QA Engineer,TravelMate App,8,2025-01-18,2025-04-05,89,155,31,4,8.4,8.0,8.13,Facing some delays due to technical debt.
+EMP008,Sneha Reddy,sneha.reddy@company.com,HR,HR Analyst,HR Analytics Dashboard,7,2024-11-05,2025-01-30,95,150,25,5,7.9,7.6,7.77,Successfully deployed the beta version.
+EMP009,Varun Singh,varun.singh@company.com,Development,Frontend Developer,E-Commerce Revamp,6,2025-01-02,2025-03-25,87,148,20,9,7.0,7.3,7.1,Completed the initial phase ahead of schedule.
+EMP010,Pooja Kulkarni,pooja.kulkarni@company.com,Data Science,ML Engineer,CustomerInsight AI,9,2024-12-10,2025-02-28,93,168,36,3,9.0,8.8,8.93,"Documentation is 50% complete, code is stable."
+EMP011,Aditya Mehta,aditya.mehta@company.com,DevOps,DevOps Engineer,Server Automation Tool,7,2025-01-03,2025-03-22,90,160,26,6,7.5,7.7,7.67,Refactoring the codebase for better performance.
+EMP012,Kavya Suresh,kavya.suresh@company.com,Support,Support Specialist,ClientIssue Manager,8,2024-12-18,2025-02-25,98,172,38,2,8.6,8.3,8.47,Collaborating with QA to fix reported bugs.
+EMP013,Arjun Reddy,arjun.reddy@company.com,Development,Backend Engineer,LogiTrack System,9,2024-11-28,2025-02-20,94,167,34,3,9.3,9.0,9.1,"Documentation is 50% complete, code is stable."
+EMP014,Shreya Banerjee,shreya.banerjee@company.com,QA,QA Analyst,Payroll Automation,6,2025-01-15,2025-03-29,89,152,24,7,7.1,7.4,7.17,Refactoring the codebase for better performance.
+EMP015,Nikhil Jain,nikhil.jain@company.com,Data Science,Data Analyst,MarketTrends AI,7,2024-12-22,2025-03-10,92,158,29,5,8.0,7.8,7.9,Refactoring the codebase for better performance.
+EMP016,Divya Menon,divya.menon@company.com,Development,Software Engineer,SaaS Billing Engine,8,2024-11-30,2025-02-27,95,166,33,4,8.7,8.4,8.53,"Documentation is 50% complete, code is stable."
+EMP017,Sahil Gupta,sahil.gupta@company.com,DevOps,Site Reliability Engineer,InfraShield,7,2024-12-05,2025-03-05,90,159,27,6,7.6,7.5,7.57,Waiting on dependency updates from the DevOps team.
+EMP018,Ritika Deshmukh,ritika.deshmukh@company.com,Support,Technical Associate,HelpDesk Pro,9,2025-01-08,2025-03-15,97,168,39,1,9.2,9.0,9.07,Refactoring the codebase for better performance.
+EMP019,Manoj Kumar,manoj.kumar@company.com,Development,Full Stack Developer,SmartEstate Platform,8,2024-12-10,2025-03-01,93,164,32,4,8.5,8.6,8.53,"Project is on track, hitting all milestones."
+EMP020,Neha Mishra,neha.mishra@company.com,QA,QA Lead,SecureBank App,9,2024-11-25,2025-02-18,96,170,37,2,9.1,8.9,9.0,Facing some delays due to technical debt.
+EMP021,Siddharth Malhotra,siddharth.malhotra@company.com,Development,System Architect,CoreBanking API,8,2024-11-15,2025-03-01,95,165,33,3,8.9,8.7,8.8,Need clarification on requirements for the next sprint.
+EMP022,Priya Chawla,priya.chawla@company.com,HR,HR Generalist,TalentAcquire AI,7,2025-01-10,2025-04-15,92,154,26,6,7.6,7.8,7.7,Completed the initial phase ahead of schedule.
+EMP023,Vikram Sethi,vikram.sethi@company.com,Data Science,Data Engineer,BigData Pipeline,9,2024-12-05,2025-02-28,96,170,38,2,9.2,9.1,9.15,Currently debugging integration issues.
+EMP024,Alisha Khan,alisha.khan@company.com,QA,Automation Engineer,TestBot Framework,8,2025-01-05,2025-03-20,93,161,30,4,8.3,8.1,8.2,"Project is on track, hitting all milestones."
+EMP025,Rahul Deshmukh,rahul.deshmukh@company.com,DevOps,Cloud Architect,AWS Migration Ph2,9,2024-11-20,2025-02-15,97,175,41,1,9.4,9.2,9.3,Successfully deployed the beta version.
+EMP026,Tanvi Hegde,tanvi.hegde@company.com,Support,Customer Success,FeedbackLoop System,7,2024-12-15,2025-03-10,89,155,28,7,7.5,7.4,7.45,Successfully deployed the beta version.
+EMP027,Karan Gill,karan.gill@company.com,Development,Frontend Lead,UX Refactor 2.0,8,2025-01-01,2025-03-30,94,163,31,5,8.6,8.4,8.5,"Project is on track, hitting all milestones."
+EMP028,Meenal Saxena,meenal.saxena@company.com,Data Science,AI Researcher,NeuralNet Vision,6,2025-01-20,2025-04-25,88,149,21,9,7.1,7.0,7.05,Facing some delays due to technical debt.
+EMP029,Rishabh Pant,rishabh.pant@company.com,Development,Mobile Developer,WalletApp iOS,9,2024-11-25,2025-02-10,95,168,36,2,9.0,8.9,8.95,Collaborating with QA to fix reported bugs.
+EMP030,Anjali Mehta,anjali.mehta@company.com,QA,Manual Tester,Legacy ERP Check,7,2024-12-28,2025-03-05,91,157,25,6,7.8,7.9,7.85,Collaborating with QA to fix reported bugs.
+EMP031,Deepak Chopra,deepak.chopra@company.com,Support,Support Engineer,Chatbot Integration,8,2025-01-08,2025-03-18,96,166,35,3,8.7,8.6,8.65,Need clarification on requirements for the next sprint.
+EMP032,Sanya Kapoor,sanya.kapoor@company.com,HR,Recruiter,Onboarding Portal,8,2024-12-10,2025-02-25,93,158,29,4,8.2,8.3,8.25,Refactoring the codebase for better performance.
+EMP033,Manish Tiwari,manish.tiwari@company.com,DevOps,SecOps Engineer,Firewall Auto-Config,7,2025-01-12,2025-04-01,90,160,27,5,7.7,7.5,7.6,Successfully deployed the beta version.
+EMP034,Esha Gupta,esha.gupta@company.com,Development,Backend Engineer,Inventory Microservice,9,2024-11-10,2025-01-28,98,172,42,1,9.5,9.3,9.4,"Project is on track, hitting all milestones."
+EMP035,Tarun Roy,tarun.roy@company.com,Data Science,BI Analyst,Exec Dashboard V3,7,2024-12-20,2025-03-15,91,156,26,6,7.9,7.7,7.8,"Project is on track, hitting all milestones."
+EMP036,Lavanya Reddy,lavanya.reddy@company.com,QA,Performance Tester,LoadBalancer Stress,8,2025-01-03,2025-03-25,94,164,32,3,8.5,8.4,8.45,Need clarification on requirements for the next sprint.
+EMP037,Kabir Bedi,kabir.bedi@company.com,Development,Full Stack Developer,Vendor Mgmt Tool,6,2025-01-15,2025-04-10,87,146,19,10,6.9,7.1,7.0,Successfully deployed the beta version.
+EMP038,Simran Kaur,simran.kaur@company.com,Support,Tech Lead,Escalation Matrix,9,2024-11-30,2025-02-20,97,170,39,2,9.3,9.1,9.2,Collaborating with QA to fix reported bugs.
+EMP039,Arnav Singh,arnav.singh@company.com,DevOps,Systems Admin,Linux Patch Auto,7,2024-12-05,2025-02-28,92,159,28,5,7.6,7.8,7.7,"Project is on track, hitting all milestones."
+EMP040,Bhavya Joshi,bhavya.joshi@company.com,Development,Software Intern,Internal Wiki Page,7,2025-01-18,2025-03-12,90,150,23,4,7.4,7.5,7.45,Successfully deployed the beta version.
+EMP041,Rajat Verma,rajat.verma@company.com,Data Science,ML Ops Engineer,Model Serving API,8,2024-12-12,2025-03-05,95,167,34,3,8.8,8.7,8.75,Successfully deployed the beta version.
+EMP042,Priti Agarwal,priti.agarwal@company.com,QA,QA Analyst,Billing Module Test,8,2025-01-06,2025-03-28,93,162,31,4,8.4,8.2,8.3,Waiting on dependency updates from the DevOps team.
+EMP043,Kunal Shah,kunal.shah@company.com,Development,UI/UX Designer,Design System V4,7,2024-12-25,2025-03-20,89,153,24,6,7.8,7.6,7.7,Need clarification on requirements for the next sprint.
+EMP044,Nisha Fernandez,nisha.fernandez@company.com,Support,Support Specialist,Client Onboard Kit,9,2024-11-18,2025-02-05,96,169,37,2,9.1,9.0,9.05,Successfully deployed the beta version.
+EMP045,Omkar Patil,omkar.patil@company.com,HR,HR Manager,Compliance Audit,8,2025-01-02,2025-03-15,94,160,30,3,8.5,8.5,8.5,Waiting on dependency updates from the DevOps team.
+EMP046,Zara Siddiqui,zara.siddiqui@company.com,Development,Blockchain Dev,CryptoGateway,9,2024-12-01,2025-02-28,97,174,40,1,9.6,9.4,9.5,Waiting on dependency updates from the DevOps team.
+EMP047,Vivek Mani,vivek.mani@company.com,DevOps,Build Engineer,Docker Registry Opt,7,2025-01-09,2025-04-05,91,158,27,5,7.5,7.7,7.6,Completed the initial phase ahead of schedule.
+EMP048,Geeta Phogat,geeta.phogat@company.com,QA,Security Tester,PenTest 2025,8,2024-11-22,2025-01-30,95,165,33,3,8.9,8.6,8.75,Need clarification on requirements for the next sprint.
+EMP049,Roshan D'Souza,roshan.dsouza@company.com,Data Science,Data Analyst,Sales Funnel Viz,7,2025-01-14,2025-03-22,90,155,25,6,7.7,7.9,7.8,Collaborating with QA to fix reported bugs.
+EMP050,Isha Malhotra,isha.malhotra@company.com,Development,Scrum Master,Agile Transformation,8,2024-12-15,2025-03-10,92,159,29,4,8.3,8.4,8.35,"Project is on track, hitting all milestones."
